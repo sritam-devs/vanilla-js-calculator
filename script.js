@@ -50,7 +50,7 @@ buttons.forEach(button => {
 });
 
 
-// 🔥 Keyboard Support
+//  Keyboard Support
 document.addEventListener("keydown", (e) => {
     const key = e.key;
 
